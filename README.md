@@ -92,15 +92,15 @@ Os prints abaixo demonstram a configuração dos tipos de solicitação, a class
 
 ### 4. Problema vinculado aos três incidentes de Wi-Fi
 
-![Problema e incidentes](img/problema.png)
+![Problema e incidentes](prints/problema.png)
 
 ### 5. Mudança vinculada ao Problema
 
-![Mudança e problema](img/mudança.png)
+![Mudança e problema](prints/mudança.png)
 
 ### 6. Filas personalizadas com JQL
 
-![Filas JQL](img/jql.png)
+![Filas JQL](prints/jql.png)
 
 ## O que aprendi
 
